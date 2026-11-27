@@ -1,8 +1,7 @@
 <img src="assets/name-liquid-glass.svg" width="100%" alt="Bin0917 · Fintech · Backend · AI Security" />
 
 <p align="center">
-  금융 IT 서비스를 만듭니다.<br/>
-  요즘은 서비스에 들어간 LLM을 안전하게 쓰는 방법에 관심이 많습니다.
+  금융 서비스를 만들고, 그 안에 들어간 LLM이 정말 안전한지 숫자로 확인해요.
 </p>
 
 <p align="center">
@@ -11,7 +10,16 @@
   <a href="mailto:leesd365@gmail.com"><img src="https://img.shields.io/badge/leesd365@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
-## 🧰 Tech Stack
+<table align="center">
+  <tr>
+    <td align="center" width="260"><h3>82.4% → 23.8%</h3><b>LLM까지 닿은 공격 비율</b><br/><sub>PayCycle 레드티밍</sub></td>
+    <td align="center" width="260"><h3>4</h3><b>오픈소스 PR</b><br/><sub>NVIDIA/garak 2건 머지</sub></td>
+    <td align="center" width="260"><h3>1등</h3><b>디지털하나로 8기</b><br/><sub>최종 프로젝트 우수상</sub></td>
+  </tr>
+</table>
+
+
+## 이런 기술을 써요
 
 <p align="center">
   <b>Backend</b><br/><br/>
@@ -45,7 +53,7 @@
 
 <br/>
 
-## 🚀 Projects
+## 이런 걸 만들었어요
 
 <table width="100%">
   <tr>
@@ -68,7 +76,7 @@
 
 <br/>
 
-## 🌱 Open Source
+## 오픈소스에 기여해요
 
 <table width="100%">
   <tr>
@@ -77,9 +85,27 @@
   </tr>
 </table>
 
+<table width="100%">
+  <tr>
+    <td>
+
+#### presidio-ko &nbsp;<a href="https://pypi.org/project/presidio-ko/"><img src="https://img.shields.io/pypi/v/presidio-ko?style=flat-square&label=PyPI&color=3182F6" alt="PyPI" /></a> <img src="https://img.shields.io/badge/python-%E2%89%A53.10-3182F6?style=flat-square" alt="Python 3.10+" />
+
+Presidio가 한국어 문장에서 놓치던 개인정보를 잡아요. 한국 전화번호·계좌번호 인식기와, 조사가 붙어도 문맥 단어를 찾는 한국어 컨텍스트 강화기를 담았어요.
+
+```bash
+pip install presidio-ko
+```
+
+<sub><a href="https://github.com/Bin0917/presidio-ko">GitHub ↗</a> · <a href="https://pypi.org/project/presidio-ko/">PyPI ↗</a></sub>
+
+</td>
+  </tr>
+</table>
+
 <br/>
 
-## 🧠 Problem Solving · Certificates
+## 꾸준히 풀고 있어요
 
 <p align="center">
   <a href="https://solved.ac/profile/shfur132"><img height="130" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=shfur132" alt="solved.ac shfur132" /></a>
@@ -90,7 +116,7 @@
 
 <br/>
 
-## 🏆 Awards
+## 이렇게 인정받았어요
 
 <p align="center">
   <img src="https://img.shields.io/badge/1ST-00A88F?style=flat-square" /> &nbsp;<b>디지털하나로 8기 최종 프로젝트</b> · 우수상<br/>
