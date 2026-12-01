@@ -48,13 +48,13 @@
 
 <a href="https://pypi.org/project/presidio-ko/"><img src="assets/card-presidio-ko.svg" width="100%" alt="presidio-ko · Presidio가 한국어 문서에서 놓치는 개인정보 13종을 찾아 한국식으로 가리고, LLM용 가명화까지 해요" /></a>
 
+[![PyPI](https://img.shields.io/pypi/v/presidio-ko?style=flat-square&label=PyPI&color=5B55C9)](https://pypi.org/project/presidio-ko/) [![GitHub](https://img.shields.io/badge/GitHub-presidio--ko-151426?style=flat-square&logo=github)](https://github.com/Bin0917/presidio-ko)
+
 ```bash
 pip install presidio-ko
 ```
 
 <a href="https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3ABin0917+is%3Amerged"><img src="assets/card-garak.svg" width="100%" alt="NVIDIA/garak · 머지된 PR #2305, #2326, #2362" /></a>
-
-[![PyPI](https://img.shields.io/pypi/v/presidio-ko?style=flat-square&label=PyPI&color=5B55C9)](https://pypi.org/project/presidio-ko/) [![GitHub](https://img.shields.io/badge/GitHub-presidio--ko-151426?style=flat-square&logo=github)](https://github.com/Bin0917/presidio-ko)
 
 <br/>
 
