@@ -54,7 +54,7 @@
 pip install presidio-ko
 ```
 
-<a href="https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3ABin0917+is%3Amerged"><img src="assets/card-garak.svg" width="100%" alt="NVIDIA/garak · 머지된 PR #2305, #2326, #2362" /></a>
+<a href="https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3ABin0917+is%3Amerged"><img src="assets/card-garak-wide.svg" width="100%" alt="NVIDIA/garak · 머지된 PR #2305, #2326, #2362" /></a>
 
 <br/>
 
