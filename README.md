@@ -46,13 +46,15 @@
 
 ## 오픈소스
 
-<a href="https://pypi.org/project/presidio-ko/"><img src="assets/card-presidio-ko.svg" width="100%" alt="presidio-ko · PyPI 패키지 · 한국 전화번호·계좌번호 인식기와 한국어 컨텍스트 강화기" /></a>
+<a href="https://pypi.org/project/presidio-ko/"><img src="assets/card-presidio-ko.svg" width="100%" alt="presidio-ko v0.2.6 · Presidio가 한국어 문서에서 놓치는 개인정보 13종을 찾아 한국식으로 가리고, LLM용 가명화까지 해요" /></a>
 
 ```bash
 pip install presidio-ko
 ```
 
-<a href="https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3ABin0917"><img src="assets/card-garak.svg" width="49%" alt="NVIDIA/garak · #2305, #2326 머지 · #2362 리뷰 중" /></a> <a href="https://github.com/data-privacy-stack/presidio/pull/2341"><img src="assets/card-presidio.svg" width="49%" alt="Presidio · #2341 리뷰 중 · #2215 반영" /></a>
+<a href="https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3ABin0917+is%3Amerged"><img src="assets/card-garak.svg" width="49%" alt="NVIDIA/garak · #2305, #2326, #2362 모두 머지" /></a> <a href="https://github.com/Bin0917/presidio-ko/releases"><img src="assets/card-releases.svg" width="49%" alt="presidio-ko 배포 기록 · v0.1.0부터 v0.2.6까지 7번" /></a>
+
+[![PyPI](https://img.shields.io/pypi/v/presidio-ko?style=flat-square&label=PyPI&color=5B55C9)](https://pypi.org/project/presidio-ko/) [![GitHub](https://img.shields.io/badge/GitHub-presidio--ko-151426?style=flat-square&logo=github)](https://github.com/Bin0917/presidio-ko)
 
 <br/>
 
